@@ -1,0 +1,9 @@
+{
+	"name": "asha32",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e02de20e-4c5c-4606-81aa-3bb1f4cf23fc",
+		"tenantId": "8287814f-e895-41aa-b054-79a7ec4ae7f3"
+	}
+}
